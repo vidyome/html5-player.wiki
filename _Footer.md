@@ -1,5 +1,4 @@
-# Company
- 
+# Shortcuts
 [Become a Publishers](https://publishers.vidyome.com/) | 
 [Why Vidyome Platform?](https://www.vidyome.com/en/why-vidyome/) |
 [Free Site Setup](https://www.vidyome.com/en/free-site-setup/) |
