@@ -10,6 +10,6 @@ After you add the videos you uploaded through the platform to your site, you wil
 # Why Vidyome Platform?
 “We target to provide users with a completely different video advertising experience with the Vidyome Platform. Our publishers do not just need an appropriate advertising account to get high CPM with their videos, a well-designed CDN infrastructure and HTML5 player technology have a direct impact on revenues. Our publishers can work with Vidyome video ads product or with own video ad product on the Vidyome Platform. Our publishers can work on both types of platforms to see the difference. Thank you in advance for choosing us.”
 
-# Fatih Kaya 
-co-founder
+### Fatih Kaya 
+### co-founder
 [fatih.kaya@vidyome.com](mailto:fatih.kaya@vidyome.com)
